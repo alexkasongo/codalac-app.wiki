@@ -1,3 +1,5 @@
+## Styles
+
 ### Globally accessible scss/sass in component files
 1.
 ```
