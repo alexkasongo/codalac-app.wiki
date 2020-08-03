@@ -12,6 +12,16 @@ npm install --save-dev node-sass sass-loader
 </style>
 ```
 
+### Global css
+1. Update css: in nuxt.config.js to your desired main file.
+```
+/*
+** Global CSS
+*/
+  css: ['~assets/scss/app.scss'],
+/*
+```
+
 ### Dealing with common imports
 1. To have a single source of variables, for example color variables, install the Nuxt Style Resource module.
 ```
