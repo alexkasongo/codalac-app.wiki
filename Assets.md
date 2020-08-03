@@ -26,11 +26,10 @@ modules: [
 3. add your Style Resources to your nuxt.config.js file.
 ```
 modules: [],
+// Globa sass object
 styleResources: {
-    scss: [
-        '~/assets/scss/variables.scss',
-    ]
-}
+    scss: ['./assets/scss/*.scss'],
+},
 ```
 _variables will now be available in all of our components, without the need to import them in every file._
 
